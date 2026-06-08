@@ -1,0 +1,4 @@
+/* App-wide resets live in App.css; keep this minimal. */
+:root {
+  color-scheme: light;
+}
